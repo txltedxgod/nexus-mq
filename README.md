@@ -1,5 +1,7 @@
 # ⚡ NexusMQ
 
+[English](README.md) · [Українська](README.uk.md)
+
 ```mermaid
 flowchart LR
     Producer([Event Producer]) -->|gRPC Stream| Broker[Nexus-MQ Broker Node]
